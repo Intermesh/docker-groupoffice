@@ -96,7 +96,7 @@ VOLUME /var/lib/groupoffice
 
 COPY docker-go-entrypoint.sh /usr/local/bin/
 
-ARG VERSION=25.0.119
+ARG VERSION=25.0.120
 ARG PACKAGE=groupoffice-$VERSION
 
 #Download package from GitHub
